@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Bloomie – Confidentialité · Privacy</title>
+<style>
+/* VOICE: calme et clair, un texte légal lisible par un ado
+   IDEA: la page d'aide d'une petite appli de jeu
+   PICTURE: aucune image, la lisibilité d'abord
+   COLOUR and TYPE: fond bleu ciel pâle de l'appli, encre marine, accent rose ; Nunito
+   LAYOUT: une colonne de lecture de 680 px */
+:root{color-scheme:light dark;--bg:light-dark(#EDF2F8,#111727);--card:light-dark(#FFFFFF,#1C2438);--ink:light-dark(#1F2A44,#EEF2FA);--muted:light-dark(#46536F,#B4BFD6);--accent:light-dark(#C2386F,#F48FB8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Nunito",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+.card{background:var(--card);border-radius:28px;padding:clamp(22px,4vw,40px);box-shadow:0 10px 30px -18px rgba(31,42,68,.35)}
+.app{font-weight:800;color:var(--accent);margin:0 0 6px}
+h1{font-size:clamp(30px,5vw,40px);line-height:1.08;margin:0 0 6px;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;margin:28px 0 6px}
+p,li{color:var(--muted);margin:0}
+ul{margin:0;padding-left:22px;display:grid;gap:4px}
+.pv-date{font-size:14px}
+.langs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.langs a{font:700 14px/1 "Nunito",system-ui,sans-serif;color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:999px;background:var(--card)}.langs a[aria-current=true]{background:var(--accent);color:#fff}:lang(ja),:lang(ko),:lang(zh){font-family:"Hiragino Sans","Noto Sans CJK JP","Noto Sans CJK KR","Noto Sans CJK SC","Apple SD Gothic Neo","PingFang SC","Microsoft YaHei",system-ui,sans-serif}section+section{margin-top:40px}h1{overflow-wrap:break-word;hyphens:auto}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body><main><nav class="langs" aria-label="Langue · Language"><a href="#fr" data-go="fr" lang="fr">Français</a><a href="#en" data-go="en" lang="en">English</a><a href="#es" data-go="es" lang="es">Español</a><a href="#pt" data-go="pt" lang="pt">Português</a><a href="#de" data-go="de" lang="de">Deutsch</a><a href="#it" data-go="it" lang="it">Italiano</a><a href="#ja" data-go="ja" lang="ja">日本語</a><a href="#ko" data-go="ko" lang="ko">한국어</a><a href="#zh" data-go="zh" lang="zh">中文</a></nav><div class="card">
+<section lang="fr" data-l="fr">
+<p class="app">My Bloomie</p>
+<h1>Politique de confidentialité</h1>
+<p class="pv-date">Mise à jour : 28 novembre 2026</p>
+<h3>En bref</h3>
+<p>My Bloomie ne te demande aucun compte et le développeur ne reçoit rien de ta partie. Aucune publicité n'est imposée : des vidéos facultatives de Google AdMob donnent des bonus, seulement si tu choisis de les regarder.</p>
+<h3>Ce qui reste sur ton téléphone</h3>
+<p>Ta partie (le nom donné à ton compagnon, sa progression, tes pièces, tes objets et tes réglages) est enregistrée dans la mémoire de l'appli, sur ton téléphone. Le développeur n'y a pas accès.</p>
+<h3>Sauvegarde Android</h3>
+<p>Si la sauvegarde Google est activée sur ton téléphone, Android peut inclure ta partie dans la sauvegarde de ton compte Google, pour que tu la retrouves sur un nouveau téléphone. Cette sauvegarde est gérée par Google ; le développeur n'y a pas accès.</p>
+<h3>Sauvegarde Google Play Jeux</h3>
+<p>Si tu es connecté à Google Play Jeux, une copie de ta partie est enregistrée dans les jeux sauvegardés de ton profil Play Jeux, pour que tu la retrouves sur un autre appareil Android. Elle est gérée par Google, selon ses règles de confidentialité ; le développeur ne la reçoit pas. Tu peux la supprimer depuis ton profil Play Jeux.</p>
+<h3>Classements, succès et amis Play Jeux</h3>
+<p>Si tu es connecté à Google Play Jeux, tes records d'arcade, le nombre de créatures découvertes et tes succès sont envoyés à Play Jeux, qui les affiche dans les classements avec ton nom de joueur Play Jeux. La liste de tes amis Play Jeux n'est lue que si tu l'autorises, pour l'afficher dans le jeu ; elle n'est ni gardée ni transmise au développeur. Tu règles ce que voient les autres joueurs dans ton profil Play Jeux.</p>
+<h3>Donner mon avis</h3>
+<p>Le bouton « Donner mon avis » ouvre ton appli e-mail avec un message pour le développeur, qui indique la version du jeu, le modèle du téléphone, la version d'Android et la langue. Rien ne part tant que tu n'appuies pas sur Envoyer ; le développeur ne garde ton adresse e-mail que pour te répondre.</p>
+<h3>Achats de pièces</h3>
+<p>Les achats sont traités par Google Play, selon les règles de confidentialité de Google. L'appli ne voit jamais tes informations de paiement : elle reçoit seulement la confirmation de l'achat, dont une empreinte est gardée dans ta partie pour qu'un achat ne soit jamais compté deux fois. Comme pour toute appli vendue sur Google Play, le développeur reçoit de Google les informations de commande nécessaires (par exemple numéro de commande, article, prix, date et pays) pour gérer les remboursements et la comptabilité. Il ne les utilise pour rien d'autre et ne les partage avec personne.</p>
+<h3>Vidéos publicitaires (Google AdMob)</h3>
+<p>Les vidéos sont fournies par Google AdMob et ne s'affichent que si tu touches un bouton « Regarder une vidéo ». Pour les afficher et lutter contre la fraude, Google peut utiliser des informations de ton téléphone, comme l'identifiant publicitaire, l'adresse IP et la façon dont tu interagis avec les pubs, selon ses règles de confidentialité (policies.google.com/technologies/ads). En Europe et au Royaume-Uni, le jeu te demande d'abord ton accord, et tu peux changer d'avis à tout moment dans les Réglages, avec « Choix pour les pubs ». Les pubs sont limitées à des contenus adaptés à la plupart des publics. Le développeur ne reçoit pas ces informations.</p>
+<h3>Notifications</h3>
+<p>Les rappels (« ton compagnon a faim »…) sont programmés sur ton téléphone ; rien ne passe par un serveur. Tu peux les couper dans les réglages du jeu ou d'Android.</p>
+<h3>Codes à partager</h3>
+<p>Le code ami contient seulement la famille et la forme de ton compagnon et un numéro tiré au hasard. Le code de sauvegarde contient ta partie. Ces codes ne quittent ton téléphone que si tu les envoies toi-même.</p>
+<h3>Autorisations</h3>
+<ul>
+<li>Notifications : pour les rappels de ton compagnon.</li>
+<li>Vibreur : petites vibrations pendant le jeu.</li>
+<li>Démarrage du téléphone : remettre les rappels en place après un redémarrage.</li>
+<li>Accès à internet : utilisé seulement par les services de Google (achats, sauvegarde Play Jeux et vidéos facultatives).</li>
+<li>Identifiant publicitaire : utilisé seulement par Google AdMob, pour les vidéos facultatives.</li>
+</ul>
+<h3>Âge</h3>
+<p>My Bloomie est destiné aux personnes de 13 ans et plus.</p>
+<h3>Conservation et suppression</h3>
+<p>Comme le jeu n'envoie rien au développeur, il n'y a rien à effacer de son côté. Pour supprimer tes données : désinstalle l'appli ou efface ses données dans les réglages d'Android (et, si tu le souhaites, la sauvegarde de ton compte Google et celle de ton profil Play Jeux). Tu peux aussi réinitialiser ou supprimer ton identifiant publicitaire dans les réglages d'Android. Les informations de commande sont conservées par Google et, chez le développeur, seulement le temps exigé par la loi.</p>
+<h3>Tes droits et contact</h3>
+<p>Tu peux demander l'accès, la correction ou la suppression des données qui te concernent, ou poser une question, en écrivant à l'adresse e-mail de contact indiquée sur la fiche de My Bloomie dans Google Play.</p>
+</section>
+<section lang="en" data-l="en">
+<p class="app">My Bloomie</p>
+<h1>Privacy policy</h1>
+<p class="pv-date">Updated: November 28, 2026</p>
+<h3>In short</h3>
+<p>My Bloomie doesn't ask you for any account and the developer receives nothing from your game. No ads are forced on you: optional Google AdMob videos give bonuses, only if you choose to watch them.</p>
+<h3>What stays on your phone</h3>
+<p>Your game (the name you gave your companion, its progress, your coins, your items and your settings) is saved in the app's storage, on your phone. The developer has no access to it.</p>
+<h3>Android backup</h3>
+<p>If Google backup is turned on on your phone, Android may include your game in your Google Account backup, so you can find it again on a new phone. This backup is managed by Google; the developer has no access to it.</p>
+<h3>Google Play Games save</h3>
+<p>If you're signed in to Google Play Games, a copy of your game is stored in the saved games of your Play Games profile, so you can find it again on another Android device. It is managed by Google, under Google's privacy rules; the developer doesn't receive it. You can delete it from your Play Games profile.</p>
+<h3>Play Games leaderboards, achievements and friends</h3>
+<p>If you're signed in to Google Play Games, your arcade records, the number of creatures you've discovered and your achievements are sent to Play Games, which shows them in the leaderboards with your Play Games player name. Your Play Games friends list is only read if you allow it, to show it in the game; it is neither kept nor passed on to the developer. You choose what other players can see in your Play Games profile.</p>
+<h3>Share my feedback</h3>
+<p>The "Share my feedback" button opens your email app with a message for the developer that includes the game version, phone model, Android version and language. Nothing is sent until you tap Send; the developer keeps your email address only to reply to you.</p>
+<h3>Coin purchases</h3>
+<p>Purchases are handled by Google Play, under Google's privacy rules. The app never sees your payment information: it only receives the purchase confirmation, a fingerprint of which is kept in your game so a purchase is never counted twice. As with any app sold on Google Play, the developer receives from Google the order information needed (for example order number, item, price, date and country) to handle refunds and accounting. It is used for nothing else and shared with no one.</p>
+<h3>Video ads (Google AdMob)</h3>
+<p>Videos are provided by Google AdMob and only appear if you tap a “Watch a video” button. To show them and fight fraud, Google may use information from your phone, such as the advertising ID, the IP address and how you interact with ads, under its privacy rules (policies.google.com/technologies/ads). In Europe and the UK, the game asks for your consent first, and you can change your mind at any time in Settings, with “Ad choices”. Ads are limited to content suitable for most audiences. The developer does not receive this information.</p>
+<h3>Notifications</h3>
+<p>Reminders (“your companion is hungry”…) are scheduled on your phone; nothing goes through a server. You can turn them off in the game's settings or in Android.</p>
+<h3>Codes to share</h3>
+<p>The friend code only contains your companion's family and form and a random number. The backup code contains your game. These codes only leave your phone if you send them yourself.</p>
+<h3>Permissions</h3>
+<ul>
+<li>Notifications: for your companion's reminders.</li>
+<li>Vibration: small vibrations while playing.</li>
+<li>Phone startup: restore reminders after a restart.</li>
+<li>Internet access: used only by Google services (purchases, Play Games save and optional videos).</li>
+<li>Advertising ID: used only by Google AdMob, for the optional videos.</li>
+</ul>
+<h3>Age</h3>
+<p>My Bloomie is intended for people aged 13 and over.</p>
+<h3>Retention and deletion</h3>
+<p>Since the game sends nothing to the developer, there is nothing to erase on their side. To delete your data: uninstall the app or clear its data in Android settings (and, if you wish, your Google Account backup and the save in your Play Games profile). You can also reset or delete your advertising ID in Android settings. Order information is kept by Google and, by the developer, only for as long as the law requires.</p>
+<h3>Your rights and contact</h3>
+<p>You can ask for access to, correction or deletion of data about you, or ask a question, by writing to the contact email address shown on the My Bloomie page in Google Play.</p>
+</section>
+<section lang="es" data-l="es">
+<p class="app">My Bloomie</p>
+<h1>Política de privacidad</h1>
+<p class="pv-date">Actualizado: 28 de noviembre de 2026</p>
+<h3>En resumen</h3>
+<p>My Bloomie no te pide ninguna cuenta y el desarrollador no recibe nada de tu partida. No se impone ninguna publicidad: los vídeos opcionales de Google AdMob dan bonus, solo si eliges verlos.</p>
+<h3>Lo que se queda en tu teléfono</h3>
+<p>Tu partida (el nombre que diste a tu compañero, su progreso, tus monedas, tus objetos y tus ajustes) se guarda en la memoria de la app, en tu teléfono. El desarrollador no tiene acceso a ella.</p>
+<h3>Copia de seguridad de Android</h3>
+<p>Si la copia de seguridad de Google está activada en tu teléfono, Android puede incluir tu partida en la copia de tu cuenta de Google, para que la recuperes en un teléfono nuevo. Esa copia la gestiona Google; el desarrollador no tiene acceso a ella.</p>
+<h3>Guardado de Google Play Juegos</h3>
+<p>Si has iniciado sesión en Google Play Juegos, se guarda una copia de tu partida en los juegos guardados de tu perfil de Play Juegos, para que la recuperes en otro dispositivo Android. La gestiona Google, según sus normas de privacidad; el desarrollador no la recibe. Puedes eliminarla desde tu perfil de Play Juegos.</p>
+<h3>Clasificaciones, logros y amigos de Play Juegos</h3>
+<p>Si has iniciado sesión en Google Play Juegos, tus récords de la sala de juegos, el número de criaturas descubiertas y tus logros se envían a Play Juegos, que los muestra en las clasificaciones con tu nombre de jugador de Play Juegos. Tu lista de amigos de Play Juegos solo se lee si lo permites, para mostrarla en el juego; no se guarda ni se envía al desarrollador. Tú decides lo que ven los demás jugadores en tu perfil de Play Juegos.</p>
+<h3>Dar mi opinión</h3>
+<p>El botón «Dar mi opinión» abre tu app de correo con un mensaje para el desarrollador que indica la versión del juego, el modelo del teléfono, la versión de Android y el idioma. No se envía nada hasta que pulsas Enviar; el desarrollador solo guarda tu dirección de correo para responderte.</p>
+<h3>Compras de monedas</h3>
+<p>Las compras las gestiona Google Play, según las normas de privacidad de Google. La app nunca ve tus datos de pago: solo recibe la confirmación de la compra, de la que se guarda una huella en tu partida para que una compra nunca se cuente dos veces. Como en cualquier app vendida en Google Play, el desarrollador recibe de Google los datos del pedido necesarios (por ejemplo número de pedido, artículo, precio, fecha y país) para gestionar reembolsos y contabilidad. No los usa para nada más ni los comparte con nadie.</p>
+<h3>Vídeos publicitarios (Google AdMob)</h3>
+<p>Los vídeos los proporciona Google AdMob y solo aparecen si tocas un botón «Ver un vídeo». Para mostrarlos y luchar contra el fraude, Google puede usar información de tu teléfono, como el identificador de publicidad, la dirección IP y cómo interactúas con los anuncios, según sus normas de privacidad (policies.google.com/technologies/ads). En Europa y el Reino Unido, el juego te pide primero tu consentimiento, y puedes cambiar de opinión en cualquier momento en Ajustes, con «Opciones de anuncios». Los anuncios se limitan a contenidos aptos para la mayoría del público. El desarrollador no recibe esta información.</p>
+<h3>Notificaciones</h3>
+<p>Los recordatorios («tu compañero tiene hambre»…) se programan en tu teléfono; nada pasa por un servidor. Puedes desactivarlos en los ajustes del juego o de Android.</p>
+<h3>Códigos para compartir</h3>
+<p>El código de amigo solo contiene la familia y la forma de tu compañero y un número al azar. El código de copia de seguridad contiene tu partida. Estos códigos solo salen de tu teléfono si los envías tú.</p>
+<h3>Permisos</h3>
+<ul>
+<li>Notificaciones: para los recordatorios de tu compañero.</li>
+<li>Vibración: pequeñas vibraciones durante el juego.</li>
+<li>Inicio del teléfono: volver a programar los recordatorios tras un reinicio.</li>
+<li>Acceso a internet: lo usan solo los servicios de Google (compras, guardado de Play Juegos y vídeos opcionales).</li>
+<li>Identificador de publicidad: lo usa solo Google AdMob, para los vídeos opcionales.</li>
+</ul>
+<h3>Edad</h3>
+<p>My Bloomie está dirigido a personas de 13 años o más.</p>
+<h3>Conservación y eliminación</h3>
+<p>Como el juego no envía nada al desarrollador, no hay nada que borrar por su parte. Para eliminar tus datos: desinstala la app o borra sus datos en los ajustes de Android (y, si quieres, la copia de seguridad de tu cuenta de Google y el guardado de tu perfil de Play Juegos). También puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android. Google conserva los datos de los pedidos y el desarrollador solo durante el tiempo que exige la ley.</p>
+<h3>Tus derechos y contacto</h3>
+<p>Puedes pedir el acceso, la corrección o la eliminación de los datos que te conciernen, o hacer una pregunta, escribiendo a la dirección de correo de contacto que aparece en la ficha de My Bloomie en Google Play.</p>
+</section>
+<section lang="pt" data-l="pt">
+<p class="app">My Bloomie</p>
+<h1>Política de privacidade</h1>
+<p class="pv-date">Atualizado em 28 de novembro de 2026</p>
+<h3>Em resumo</h3>
+<p>O My Bloomie não pede nenhuma conta e o desenvolvedor não recebe nada da sua partida. Nenhum anúncio é obrigatório: vídeos opcionais do Google AdMob dão bônus, só se você escolher assisti-los.</p>
+<h3>O que fica no seu celular</h3>
+<p>Sua partida (o nome que você deu ao seu companheiro, o progresso dele, suas moedas, seus itens e suas configurações) fica salva na memória do app, no seu celular. O desenvolvedor não tem acesso a ela.</p>
+<h3>Backup do Android</h3>
+<p>Se o backup do Google estiver ativado no seu celular, o Android pode incluir sua partida no backup da sua Conta do Google, para você recuperá-la num celular novo. Esse backup é gerenciado pelo Google; o desenvolvedor não tem acesso a ele.</p>
+<h3>Salvamento do Google Play Games</h3>
+<p>Se você estiver conectado ao Google Play Games, uma cópia da sua partida fica salva nos jogos salvos do seu perfil do Play Games, para você recuperá-la em outro dispositivo Android. Ela é gerenciada pelo Google, conforme as regras de privacidade do Google; o desenvolvedor não a recebe. Você pode excluí-la pelo seu perfil do Play Games.</p>
+<h3>Rankings, conquistas e amigos do Play Games</h3>
+<p>Se você estiver conectado ao Google Play Games, seus recordes do fliperama, o número de criaturas descobertas e suas conquistas são enviados ao Play Games, que os mostra nos rankings com seu nome de jogador do Play Games. Sua lista de amigos do Play Games só é lida se você permitir, para mostrá-la no jogo; ela não é guardada nem enviada ao desenvolvedor. Você escolhe o que os outros jogadores veem no seu perfil do Play Games.</p>
+<h3>Dar minha opinião</h3>
+<p>O botão "Dar minha opinião" abre seu app de e-mail com uma mensagem para o desenvolvedor que indica a versão do jogo, o modelo do celular, a versão do Android e o idioma. Nada é enviado até você tocar em Enviar; o desenvolvedor só guarda seu endereço de e-mail para te responder.</p>
+<h3>Compras de moedas</h3>
+<p>As compras são processadas pelo Google Play, conforme as regras de privacidade do Google. O app nunca vê seus dados de pagamento: recebe só a confirmação da compra, da qual uma impressão digital fica guardada na sua partida para que uma compra nunca seja contada duas vezes. Como em qualquer app vendido no Google Play, o desenvolvedor recebe do Google as informações de pedido necessárias (por exemplo número do pedido, item, preço, data e país) para cuidar de reembolsos e da contabilidade. Elas não são usadas para mais nada nem compartilhadas com ninguém.</p>
+<h3>Vídeos de anúncios (Google AdMob)</h3>
+<p>Os vídeos são fornecidos pelo Google AdMob e só aparecem se você tocar em um botão “Assistir a um vídeo”. Para exibi-los e combater fraudes, o Google pode usar informações do seu celular, como o ID de publicidade, o endereço IP e a forma como você interage com os anúncios, conforme as regras de privacidade do Google (policies.google.com/technologies/ads). Na Europa e no Reino Unido, o jogo pede primeiro o seu consentimento, e você pode mudar de ideia a qualquer momento em Configurações, com “Opções de anúncios”. Os anúncios são limitados a conteúdos adequados para a maioria dos públicos. O desenvolvedor não recebe essas informações.</p>
+<h3>Notificações</h3>
+<p>Os lembretes (“seu companheiro está com fome”…) são programados no seu celular; nada passa por um servidor. Você pode desativá-los nas configurações do jogo ou do Android.</p>
+<h3>Códigos para compartilhar</h3>
+<p>O código de amigo contém só a família e a forma do seu companheiro e um número aleatório. O código de backup contém sua partida. Esses códigos só saem do seu celular se você mesmo os enviar.</p>
+<h3>Permissões</h3>
+<ul>
+<li>Notificações: para os lembretes do seu companheiro.</li>
+<li>Vibração: pequenas vibrações durante o jogo.</li>
+<li>Inicialização do celular: reprogramar os lembretes depois de reiniciar.</li>
+<li>Acesso à internet: usado só pelos serviços do Google (compras, salvamento do Play Games e vídeos opcionais).</li>
+<li>ID de publicidade: usado só pelo Google AdMob, para os vídeos opcionais.</li>
+</ul>
+<h3>Idade</h3>
+<p>O My Bloomie é destinado a pessoas com 13 anos ou mais.</p>
+<h3>Retenção e exclusão</h3>
+<p>Como o jogo não envia nada ao desenvolvedor, não há nada a apagar do lado dele. Para excluir seus dados: desinstale o app ou limpe os dados dele nas configurações do Android (e, se quiser, o backup da sua Conta do Google e o salvamento do seu perfil do Play Games). Você também pode redefinir ou excluir seu ID de publicidade nas configurações do Android. As informações de pedido são guardadas pelo Google e, pelo desenvolvedor, só pelo tempo exigido por lei.</p>
+<h3>Seus direitos e contato</h3>
+<p>Você pode pedir acesso, correção ou exclusão dos dados sobre você, ou fazer uma pergunta, escrevendo para o e-mail de contato indicado na página do My Bloomie no Google Play.</p>
+</section>
+<section lang="de" data-l="de">
+<p class="app">My Bloomie</p>
+<h1>Datenschutzerklärung</h1>
+<p class="pv-date">Stand: 28. November 2026</p>
+<h3>Kurz gesagt</h3>
+<p>My Bloomie verlangt kein Konto, und der Entwickler erhält nichts von deinem Spielstand. Keine Werbung wird aufgezwungen: Freiwillige Videos von Google AdMob geben Boni, nur wenn du sie ansehen möchtest.</p>
+<h3>Was auf deinem Handy bleibt</h3>
+<p>Dein Spielstand (der Name deines Begleiters, sein Fortschritt, deine Münzen, deine Gegenstände und deine Einstellungen) wird im Speicher der App auf deinem Handy gesichert. Der Entwickler hat keinen Zugriff darauf.</p>
+<h3>Android-Sicherung</h3>
+<p>Wenn die Google-Sicherung auf deinem Handy aktiviert ist, kann Android deinen Spielstand in die Sicherung deines Google-Kontos aufnehmen, damit du ihn auf einem neuen Handy wiederfindest. Diese Sicherung wird von Google verwaltet; der Entwickler hat keinen Zugriff darauf.</p>
+<h3>Google Play Spiele-Sicherung</h3>
+<p>Wenn du bei Google Play Spiele angemeldet bist, wird eine Kopie deines Spielstands in den gespeicherten Spielen deines Play Spiele-Profils abgelegt, damit du ihn auf einem anderen Android-Gerät wiederfindest. Sie wird von Google gemäß den Datenschutzregeln von Google verwaltet; der Entwickler erhält sie nicht. Du kannst sie in deinem Play Spiele-Profil löschen.</p>
+<h3>Bestenlisten, Erfolge und Freunde in Play Spiele</h3>
+<p>Wenn du bei Google Play Spiele angemeldet bist, werden deine Arcade-Rekorde, die Zahl der entdeckten Wesen und deine Erfolge an Play Spiele gesendet, das sie mit deinem Play-Spiele-Spielernamen in den Bestenlisten zeigt. Deine Play-Spiele-Freundesliste wird nur gelesen, wenn du es erlaubst, um sie im Spiel anzuzeigen; sie wird weder gespeichert noch an den Entwickler weitergegeben. Was andere Spieler sehen, legst du in deinem Play-Spiele-Profil fest.</p>
+<h3>Feedback geben</h3>
+<p>Die Schaltfläche „Feedback geben" öffnet deine E-Mail-App mit einer Nachricht an den Entwickler, die Spielversion, Handymodell, Android-Version und Sprache enthält. Es wird nichts gesendet, bevor du auf Senden tippst; der Entwickler behält deine E-Mail-Adresse nur, um dir zu antworten.</p>
+<h3>Münzkäufe</h3>
+<p>Käufe werden von Google Play gemäß den Datenschutzregeln von Google abgewickelt. Die App sieht nie deine Zahlungsdaten: Sie erhält nur die Kaufbestätigung, von der ein Fingerabdruck in deinem Spielstand gespeichert wird, damit ein Kauf nie doppelt gezählt wird. Wie bei jeder auf Google Play verkauften App erhält der Entwickler von Google die nötigen Bestelldaten (zum Beispiel Bestellnummer, Artikel, Preis, Datum und Land), um Erstattungen und Buchhaltung abzuwickeln. Sie werden für nichts anderes verwendet und mit niemandem geteilt.</p>
+<h3>Werbevideos (Google AdMob)</h3>
+<p>Die Videos stammen von Google AdMob und erscheinen nur, wenn du auf „Video ansehen“ tippst. Um sie anzuzeigen und Betrug zu bekämpfen, kann Google Informationen deines Handys nutzen, etwa die Werbe-ID, die IP-Adresse und wie du mit Anzeigen umgehst, gemäß den Datenschutzregeln von Google (policies.google.com/technologies/ads). In Europa und im Vereinigten Königreich fragt das Spiel zuerst nach deiner Einwilligung, und du kannst sie jederzeit in den Einstellungen unter „Werbeeinstellungen“ ändern. Die Anzeigen sind auf Inhalte beschränkt, die für die meisten Zielgruppen geeignet sind. Der Entwickler erhält diese Informationen nicht.</p>
+<h3>Benachrichtigungen</h3>
+<p>Erinnerungen („dein Begleiter hat Hunger“ …) werden auf deinem Handy geplant; nichts läuft über einen Server. Du kannst sie in den Spieleinstellungen oder in Android ausschalten.</p>
+<h3>Codes zum Teilen</h3>
+<p>Der Freundescode enthält nur Familie und Form deines Begleiters und eine Zufallszahl. Der Sicherungscode enthält deinen Spielstand. Diese Codes verlassen dein Handy nur, wenn du sie selbst verschickst.</p>
+<h3>Berechtigungen</h3>
+<ul>
+<li>Benachrichtigungen: für die Erinnerungen deines Begleiters.</li>
+<li>Vibration: kleine Vibrationen beim Spielen.</li>
+<li>Handystart: Erinnerungen nach einem Neustart wiederherstellen.</li>
+<li>Internetzugriff: wird nur von Google-Diensten genutzt (Käufe, Play Spiele-Sicherung und freiwillige Videos).</li>
+<li>Werbe-ID: wird nur von Google AdMob genutzt, für die freiwilligen Videos.</li>
+</ul>
+<h3>Alter</h3>
+<p>My Bloomie richtet sich an Personen ab 13 Jahren.</p>
+<h3>Speicherung und Löschung</h3>
+<p>Da das Spiel nichts an den Entwickler sendet, gibt es bei ihm nichts zu löschen. So löschst du deine Daten: Deinstalliere die App oder lösche ihre Daten in den Android-Einstellungen (und, wenn du willst, die Sicherung deines Google-Kontos und die Sicherung in deinem Play Spiele-Profil). Deine Werbe-ID kannst du in den Android-Einstellungen zurücksetzen oder löschen. Bestelldaten werden von Google und beim Entwickler nur so lange aufbewahrt, wie das Gesetz es verlangt.</p>
+<h3>Deine Rechte und Kontakt</h3>
+<p>Du kannst Auskunft, Berichtigung oder Löschung deiner Daten verlangen oder eine Frage stellen, indem du an die Kontakt-E-Mail-Adresse schreibst, die auf der Seite von My Bloomie bei Google Play steht.</p>
+</section>
+<section lang="it" data-l="it">
+<p class="app">My Bloomie</p>
+<h1>Informativa sulla privacy</h1>
+<p class="pv-date">Aggiornato il 28 novembre 2026</p>
+<h3>In breve</h3>
+<p>My Bloomie non ti chiede alcun account e lo sviluppatore non riceve nulla della tua partita. Nessuna pubblicità è imposta: i video facoltativi di Google AdMob danno dei bonus, solo se scegli di guardarli.</p>
+<h3>Cosa resta sul tuo telefono</h3>
+<p>La tua partita (il nome che hai dato al tuo compagno, i suoi progressi, le tue monete, i tuoi oggetti e le tue impostazioni) è salvata nella memoria dell'app, sul tuo telefono. Lo sviluppatore non vi ha accesso.</p>
+<h3>Backup di Android</h3>
+<p>Se il backup di Google è attivo sul tuo telefono, Android può includere la tua partita nel backup del tuo account Google, così la ritrovi su un nuovo telefono. Questo backup è gestito da Google; lo sviluppatore non vi ha accesso.</p>
+<h3>Salvataggio di Google Play Giochi</h3>
+<p>Se hai effettuato l'accesso a Google Play Giochi, una copia della tua partita viene salvata nei giochi salvati del tuo profilo Play Giochi, così la ritrovi su un altro dispositivo Android. È gestita da Google, secondo le sue regole sulla privacy; lo sviluppatore non la riceve. Puoi eliminarla dal tuo profilo Play Giochi.</p>
+<h3>Classifiche, obiettivi e amici di Play Giochi</h3>
+<p>Se hai effettuato l'accesso a Google Play Giochi, i tuoi record della sala giochi, il numero di creature scoperte e i tuoi obiettivi vengono inviati a Play Giochi, che li mostra nelle classifiche con il tuo nome giocatore di Play Giochi. La tua lista di amici di Play Giochi viene letta solo se lo consenti, per mostrarla nel gioco; non viene conservata né inviata allo sviluppatore. Sei tu a scegliere cosa vedono gli altri giocatori nel tuo profilo Play Giochi.</p>
+<h3>Dai il tuo parere</h3>
+<p>Il pulsante «Dai il tuo parere» apre la tua app di posta con un messaggio per lo sviluppatore che indica la versione del gioco, il modello del telefono, la versione di Android e la lingua. Non parte nulla finché non tocchi Invia; lo sviluppatore conserva il tuo indirizzo email solo per risponderti.</p>
+<h3>Acquisti di monete</h3>
+<p>Gli acquisti sono gestiti da Google Play, secondo le regole sulla privacy di Google. L'app non vede mai i tuoi dati di pagamento: riceve solo la conferma dell'acquisto, di cui un'impronta resta nella tua partita perché un acquisto non venga mai contato due volte. Come per ogni app venduta su Google Play, lo sviluppatore riceve da Google i dati d'ordine necessari (per esempio numero d'ordine, articolo, prezzo, data e paese) per gestire rimborsi e contabilità. Non li usa per nient'altro e non li condivide con nessuno.</p>
+<h3>Video pubblicitari (Google AdMob)</h3>
+<p>I video sono forniti da Google AdMob e compaiono solo se tocchi un pulsante «Guarda un video». Per mostrarli e combattere le frodi, Google può usare informazioni del tuo telefono, come l'ID pubblicità, l'indirizzo IP e il modo in cui interagisci con gli annunci, secondo le sue regole sulla privacy (policies.google.com/technologies/ads). In Europa e nel Regno Unito il gioco ti chiede prima il consenso, e puoi cambiare idea in qualsiasi momento nelle Impostazioni, con «Scelte sugli annunci». Gli annunci sono limitati a contenuti adatti alla maggior parte del pubblico. Lo sviluppatore non riceve queste informazioni.</p>
+<h3>Notifiche</h3>
+<p>I promemoria («il tuo compagno ha fame»…) sono programmati sul tuo telefono; niente passa da un server. Puoi disattivarli nelle impostazioni del gioco o di Android.</p>
+<h3>Codici da condividere</h3>
+<p>Il codice amico contiene solo la famiglia e la forma del tuo compagno e un numero casuale. Il codice di backup contiene la tua partita. Questi codici lasciano il tuo telefono solo se li invii tu.</p>
+<h3>Autorizzazioni</h3>
+<ul>
+<li>Notifiche: per i promemoria del tuo compagno.</li>
+<li>Vibrazione: piccole vibrazioni durante il gioco.</li>
+<li>Avvio del telefono: ripristinare i promemoria dopo un riavvio.</li>
+<li>Accesso a internet: usato solo dai servizi Google (acquisti, salvataggio di Play Giochi e video facoltativi).</li>
+<li>ID pubblicità: usato solo da Google AdMob, per i video facoltativi.</li>
+</ul>
+<h3>Età</h3>
+<p>My Bloomie è destinato a persone dai 13 anni in su.</p>
+<h3>Conservazione e cancellazione</h3>
+<p>Poiché il gioco non invia nulla allo sviluppatore, non c'è nulla da cancellare dalla sua parte. Per eliminare i tuoi dati: disinstalla l'app o cancellane i dati nelle impostazioni di Android (e, se vuoi, il backup del tuo account Google e il salvataggio del tuo profilo Play Giochi). Puoi anche reimpostare o eliminare il tuo ID pubblicità nelle impostazioni di Android. I dati degli ordini sono conservati da Google e, dallo sviluppatore, solo per il tempo richiesto dalla legge.</p>
+<h3>I tuoi diritti e contatti</h3>
+<p>Puoi chiedere l'accesso, la correzione o la cancellazione dei dati che ti riguardano, o fare una domanda, scrivendo all'indirizzo email di contatto indicato nella scheda di My Bloomie su Google Play.</p>
+</section>
+<section lang="ja" data-l="ja">
+<p class="app">My Bloomie</p>
+<h1>プライバシーポリシー</h1>
+<p class="pv-date">更新日：2026年11月28日</p>
+<h3>かんたんに言うと</h3>
+<p>My Bloomieはアカウントを求めず、開発者があなたのゲームのデータを受け取ることもありません。広告が勝手に表示されることはありません。Google AdMobの動画は、見たいときだけ見ればボーナスがもらえる任意のものです。</p>
+<h3>スマホの中に残るもの</h3>
+<p>ゲームのデータ（パートナーの名前、育ち具合、コイン、アイテム、設定）は、スマホの中のアプリの保存領域に記録されます。開発者はそれを見ることができません。</p>
+<h3>Androidのバックアップ</h3>
+<p>スマホでGoogleのバックアップがオンになっていると、新しいスマホでも続きができるように、AndroidがゲームのデータをGoogleアカウントのバックアップに含めることがあります。このバックアップはGoogleが管理しており、開発者は見ることができません。</p>
+<h3>Google Play ゲームのセーブ</h3>
+<p>Google Play ゲームにログインしていると、別のAndroid端末でも続きができるように、ゲームのデータのコピーがPlay ゲームのプロフィールのセーブデータに保存されます。このデータはGoogleがプライバシールールにしたがって管理しており、開発者が受け取ることはありません。Play ゲームのプロフィールから削除できます。</p>
+<h3>Play ゲームのランキング・実績・友だち</h3>
+<p>Google Play ゲームにログインしていると、ゲームセンターの記録、見つけた生き物の数、実績が Play ゲームに送られ、Play ゲームのプレイヤー名といっしょにランキングに表示されます。Play ゲームの友だちリストは、きみが許可したときだけ、ゲーム内に表示するために読みこまれます。保存されたり開発者に送られたりすることはありません。ほかのプレイヤーに見せる内容は、Play ゲームのプロフィールで設定できます。</p>
+<h3>感想を送る</h3>
+<p>「感想を送る」ボタンを押すと、メールアプリが開き、ゲームのバージョン、スマホの機種、Android のバージョン、言語が書かれた開発者あてのメッセージが用意されます。送信を押すまで何も送られません。開発者がきみのメールアドレスを使うのは、返信するときだけです。</p>
+<h3>コインの購入</h3>
+<p>購入はGoogleのプライバシールールにしたがってGoogle Playが処理します。アプリが支払い情報を見ることはありません。受け取るのは購入の確認だけで、同じ購入が二重に数えられないよう、その識別用の記録をゲームのデータに残します。Google Playで販売されるほかのアプリと同じく、返金や会計のために必要な注文情報（注文番号、商品、価格、日付、国など）を開発者はGoogleから受け取ります。それ以外の目的には使わず、だれとも共有しません。</p>
+<h3>動画広告（Google AdMob）</h3>
+<p>動画はGoogle AdMobが提供し、「動画を見る」ボタンを押したときだけ表示されます。表示と不正防止のために、Googleは広告IDやIPアドレス、広告の操作状況などスマホの情報を、Googleのプライバシールール（policies.google.com/technologies/ads）にしたがって使うことがあります。ヨーロッパとイギリスでは、まずあなたの同意を確認します。同意は「設定」の「広告の設定」からいつでも変更できます。広告は、ほとんどの人に適した内容に限定しています。開発者がこれらの情報を受け取ることはありません。</p>
+<h3>通知</h3>
+<p>お知らせ（「パートナーがおなかをすかせているよ」など）はスマホの中で予約され、サーバーを通りません。ゲームの設定やAndroidの設定でオフにできます。</p>
+<h3>シェア用のコード</h3>
+<p>友だちコードにふくまれるのは、パートナーの家族と姿、ランダムな番号だけです。バックアップコードにはゲームのデータが入っています。これらのコードは、自分で送らないかぎりスマホの外に出ません。</p>
+<h3>権限</h3>
+<ul>
+<li>通知：パートナーのお知らせのため。</li>
+<li>バイブレーション：ゲーム中の小さな振動のため。</li>
+<li>スマホの起動：再起動のあとにお知らせを設定しなおすため。</li>
+<li>インターネット接続：Googleのサービス（購入、Play ゲームのセーブ、任意の動画）だけが使います。</li>
+<li>広告ID：Google AdMobが任意の動画のためだけに使います。</li>
+</ul>
+<h3>年齢</h3>
+<p>My Bloomieは13歳以上の方を対象としています。</p>
+<h3>保存と削除</h3>
+<p>ゲームは開発者に何も送らないので、開発者の側で消すものはありません。データを消すには、アプリをアンインストールするか、Androidの設定でアプリのデータを消去してください（必要ならGoogleアカウントのバックアップと、Play ゲームのプロフィールのセーブデータも）。広告IDはAndroidの設定でリセットまたは削除できます。注文情報はGoogleが保管し、開発者のもとでは法律で定められた期間だけ保管されます。</p>
+<h3>あなたの権利とお問い合わせ</h3>
+<p>自分に関するデータの開示・訂正・削除のご依頼やご質問は、Google PlayのMy Bloomieのページにある連絡先メールアドレスまでお送りください。</p>
+</section>
+<section lang="ko" data-l="ko">
+<p class="app">My Bloomie</p>
+<h1>개인정보 처리방침</h1>
+<p class="pv-date">업데이트: 2026년 11월 28일</p>
+<h3>요약</h3>
+<p>My Bloomie는 계정을 요구하지 않으며, 개발자는 내 게임 데이터를 전혀 받지 않아요. 광고가 강제로 나오지 않아요. Google AdMob 영상은 원할 때만 보고 보너스를 받는 선택 사항이에요.</p>
+<h3>휴대폰에 남는 것</h3>
+<p>게임 데이터(단짝에게 지어 준 이름, 성장 과정, 코인, 아이템, 설정)는 휴대폰의 앱 저장 공간에 저장돼요. 개발자는 여기에 접근할 수 없어요.</p>
+<h3>Android 백업</h3>
+<p>휴대폰에서 Google 백업이 켜져 있으면, 새 휴대폰에서도 이어서 할 수 있도록 Android가 게임 데이터를 Google 계정 백업에 포함할 수 있어요. 이 백업은 Google이 관리하며 개발자는 접근할 수 없어요.</p>
+<h3>Google Play 게임즈 저장</h3>
+<p>Google Play 게임즈에 로그인되어 있으면, 다른 Android 기기에서도 이어서 할 수 있도록 게임 데이터의 사본이 Play 게임즈 프로필의 저장된 게임에 보관돼요. 이 데이터는 Google이 개인정보 규칙에 따라 관리하며 개발자는 받지 않아요. Play 게임즈 프로필에서 삭제할 수 있어요.</p>
+<h3>Play 게임즈 순위표, 업적, 친구</h3>
+<p>Google Play 게임즈에 로그인되어 있으면 오락실 기록, 발견한 생물 수, 업적이 Play 게임즈로 전송되고, Play 게임즈 플레이어 이름과 함께 순위표에 표시돼요. Play 게임즈 친구 목록은 허용한 경우에만 게임 안에 보여 주기 위해 읽으며, 저장하거나 개발자에게 보내지 않아요. 다른 플레이어에게 보이는 내용은 Play 게임즈 프로필에서 정할 수 있어요.</p>
+<h3>의견 보내기</h3>
+<p>'의견 보내기' 버튼을 누르면 이메일 앱이 열리고, 게임 버전, 휴대폰 모델, Android 버전, 언어가 적힌 개발자용 메시지가 준비돼요. 보내기를 누르기 전에는 아무것도 전송되지 않으며, 개발자는 답장을 위해서만 이메일 주소를 보관해요.</p>
+<h3>코인 구매</h3>
+<p>구매는 Google 개인정보 규칙에 따라 Google Play가 처리해요. 앱은 결제 정보를 절대 보지 않아요. 구매 확인만 받으며, 같은 구매가 두 번 계산되지 않도록 그 식별값을 게임 데이터에 보관해요. Google Play에서 판매되는 다른 앱과 마찬가지로, 개발자는 환불과 회계 처리에 필요한 주문 정보(예: 주문 번호, 상품, 가격, 날짜, 국가)를 Google로부터 받아요. 다른 용도로는 쓰지 않고 누구와도 공유하지 않아요.</p>
+<h3>동영상 광고(Google AdMob)</h3>
+<p>영상은 Google AdMob이 제공하며, ‘영상 보기’ 버튼을 누를 때만 나와요. 광고를 보여 주고 부정행위를 막기 위해 Google은 광고 ID, IP 주소, 광고와의 상호작용 같은 휴대폰 정보를 Google 개인정보 규칙(policies.google.com/technologies/ads)에 따라 사용할 수 있어요. 유럽과 영국에서는 먼저 동의를 물어보며, 설정의 ‘광고 선택’에서 언제든지 바꿀 수 있어요. 광고는 대부분의 사람에게 적합한 내용으로 제한돼요. 개발자는 이 정보를 받지 않아요.</p>
+<h3>알림</h3>
+<p>알림(“단짝이 배고파요” 등)은 휴대폰에서 예약되며 서버를 거치지 않아요. 게임 설정이나 Android 설정에서 끌 수 있어요.</p>
+<h3>공유용 코드</h3>
+<p>친구 코드에는 단짝의 가족과 모습, 무작위 숫자만 들어 있어요. 백업 코드에는 게임 데이터가 들어 있어요. 이 코드들은 직접 보내지 않는 한 휴대폰 밖으로 나가지 않아요.</p>
+<h3>권한</h3>
+<ul>
+<li>알림: 단짝 알림을 위해.</li>
+<li>진동: 게임 중 작은 진동을 위해.</li>
+<li>휴대폰 시작: 재시작 후 알림을 다시 설정하기 위해.</li>
+<li>인터넷 접속: Google 서비스(구매, Play 게임즈 저장, 선택형 영상)만 사용해요.</li>
+<li>광고 ID: Google AdMob이 선택형 영상에만 사용해요.</li>
+</ul>
+<h3>연령</h3>
+<p>My Bloomie는 13세 이상을 대상으로 해요.</p>
+<h3>보관 및 삭제</h3>
+<p>게임은 개발자에게 아무것도 보내지 않으므로 개발자 쪽에서 지울 것은 없어요. 데이터를 삭제하려면 앱을 삭제하거나 Android 설정에서 앱 데이터를 지우세요(원하면 Google 계정 백업과 Play 게임즈 프로필의 저장 데이터도). 광고 ID는 Android 설정에서 재설정하거나 삭제할 수 있어요. 주문 정보는 Google이 보관하며, 개발자는 법이 요구하는 기간 동안만 보관해요.</p>
+<h3>권리 및 문의</h3>
+<p>본인 데이터의 열람·정정·삭제를 요청하거나 질문이 있으면, Google Play의 My Bloomie 페이지에 있는 문의 이메일 주소로 연락해 주세요.</p>
+</section>
+<section lang="zh" data-l="zh">
+<p class="app">My Bloomie</p>
+<h1>隐私政策</h1>
+<p class="pv-date">更新日期：2026年11月28日</p>
+<h3>简而言之</h3>
+<p>My Bloomie不需要任何账号，开发者也不会收到你的任何游戏数据。不会强制显示广告：Google AdMob 的视频是可选的，只有你选择观看时才会获得奖励。</p>
+<h3>留在你手机上的内容</h3>
+<p>你的游戏数据（伙伴的名字、成长进度、金币、物品和设置）保存在你手机上的应用存储中。开发者无法访问。</p>
+<h3>Android 备份</h3>
+<p>如果你的手机开启了 Google 备份，Android 可能会把游戏数据包含在你的 Google 账号备份中，方便你在新手机上找回。该备份由 Google 管理，开发者无法访问。</p>
+<h3>Google Play 游戏存档</h3>
+<p>如果你登录了 Google Play 游戏，你的游戏数据副本会保存在 Play 游戏个人资料的存档中，方便你在其他 Android 设备上找回。该存档由 Google 按照其隐私规则管理，开发者不会收到。你可以在 Play 游戏个人资料中删除它。</p>
+<h3>Play 游戏排行榜、成就和好友</h3>
+<p>如果你登录了 Google Play 游戏，你的游戏厅纪录、已发现的生物数量和成就会发送到 Play 游戏，并以你的 Play 游戏玩家名称显示在排行榜中。只有在你允许时，才会读取你的 Play 游戏好友列表，用于在游戏中显示；它不会被保存，也不会发给开发者。其他玩家能看到什么，由你在 Play 游戏个人资料中设置。</p>
+<h3>发送意见</h3>
+<p>“发送意见”按钮会打开你的邮件应用，并准备好一封写给开发者的邮件，其中包含游戏版本、手机型号、Android 版本和语言。在你点“发送”之前不会发出任何内容；开发者只会为了回复你而保留你的邮箱地址。</p>
+<h3>金币购买</h3>
+<p>购买由 Google Play 按照 Google 的隐私规则处理。应用永远看不到你的支付信息：它只接收购买确认，并在游戏数据中保留一个识别标记，确保同一笔购买不会被计算两次。和所有在 Google Play 上销售的应用一样，开发者会从 Google 收到处理退款和记账所需的订单信息（例如订单号、商品、价格、日期和国家/地区）。这些信息不会用于其他用途，也不会与任何人分享。</p>
+<h3>视频广告（Google AdMob）</h3>
+<p>视频由 Google AdMob 提供，只有在你点击“看视频”按钮时才会出现。为了展示广告和防止欺诈，Google 可能会按照其隐私规则（policies.google.com/technologies/ads）使用你手机上的信息，例如广告 ID、IP 地址以及你与广告的互动情况。在欧洲和英国，游戏会先征求你的同意，你可以随时在“设置”的“广告选项”中更改。广告仅限于适合大多数人群的内容。开发者不会收到这些信息。</p>
+<h3>通知</h3>
+<p>提醒（“你的伙伴饿了”等）在你的手机上设定，不经过任何服务器。你可以在游戏设置或 Android 设置中关闭。</p>
+<h3>可分享的代码</h3>
+<p>好友代码只包含你伙伴的家族、形态和一个随机数字。备份代码包含你的游戏数据。这些代码只有在你自己发送时才会离开手机。</p>
+<h3>权限</h3>
+<ul>
+<li>通知：用于伙伴的提醒。</li>
+<li>振动：游戏时的轻微振动。</li>
+<li>手机启动：重启后恢复提醒。</li>
+<li>网络访问：仅供 Google 服务使用（购买、Play 游戏存档和可选视频）。</li>
+<li>广告 ID：仅供 Google AdMob 用于可选视频。</li>
+</ul>
+<h3>年龄</h3>
+<p>My Bloomie面向13岁及以上的用户。</p>
+<h3>保存与删除</h3>
+<p>由于游戏不会向开发者发送任何内容，开发者那边没有需要删除的数据。要删除你的数据：卸载应用，或在 Android 设置中清除其数据（如果愿意，也可以删除 Google 账号中的备份和 Play 游戏个人资料中的存档）。你也可以在 Android 设置中重置或删除广告 ID。订单信息由 Google 保存，开发者仅在法律要求的期限内保存。</p>
+<h3>你的权利与联系方式</h3>
+<p>如需访问、更正或删除与你有关的数据，或有任何问题，请发邮件至 Google Play 上My Bloomie页面所列的联系邮箱。</p>
+</section>
+</div></main>
+<script>
+(function(){
+  var L = ['fr','en','es','pt','de','it','ja','ko','zh'];
+  function pick(){
+    var q = (location.search.match(/[?&]lang=([a-z]{2})/) || [])[1] || location.hash.slice(1);
+    if (L.indexOf(q) >= 0) return q;
+    var n = [].concat(navigator.languages || [], navigator.language || []);
+    for (var i = 0; i < n.length; i++){ var c = String(n[i]).slice(0, 2).toLowerCase(); if (L.indexOf(c) >= 0) return c; }
+    return 'en';
+  }
+  function show(l){
+    document.querySelectorAll('section[data-l]').forEach(function(s){ s.hidden = s.getAttribute('data-l') !== l; });
+    document.querySelectorAll('[data-go]').forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('data-go') === l ? 'true' : 'false'); });
+    document.documentElement.lang = l;
+  }
+  document.querySelectorAll('[data-go]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); show(a.getAttribute('data-go')); try { history.replaceState(null, '', '#' + a.getAttribute('data-go')); } catch(err){} }); });
+  show(pick());
+})();
+</script>
+</body></html>
